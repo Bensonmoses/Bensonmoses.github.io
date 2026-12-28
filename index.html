@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Benson Moses Palaparthi, AI/ML Engineer in Dallas, Texas. Case studies in LLM automation, n8n, LinkedIn job pipelines, YouTube automation and machine learning.">
+<meta property="og:title" content="Benson Moses Palaparthi | AI/ML Engineer">
+<meta property="og:description" content="Case studies in LLM automation, n8n workflows, AI content pipelines and machine learning.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bensonmoses.github.io/">
+<meta name="theme-color" content="#0d1b2e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23ffd84a'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%230d1b2e'%3EBM%3C/text%3E%3C/svg%3E">
+<style>html{scroll-behavior:smooth}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Benson Moses Palaparthi | AI/ML Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a calm, credible engineer portfolio for hiring managers, recruiters and clients
+   IDEA an automation canvas: each project is a pipeline you can open as a case study
+   PICTURE large live workflow diagram of the LinkedIn recruiter-post pipeline, token travelling it
+   COLOUR white ground, ink #101418, slate, deep navy #0d1b2e hero band, warm yellow #ffd84a only on key figures
+   TYPE Manrope 800 display + Manrope text
+   LAYOUT navy hero: headline left, figures right, diagram full width; phone stacks headline, figures, diagram */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f141a);--ink:light-dark(#101418,#eef1f4);--slate:light-dark(#4a5866,#a3b0bd);--line:light-dark(#e2e6ea,#27303a);--panel:light-dark(#f5f7f9,#161c23);--navy:#0d1b2e;--navy2:#13253d;--yel:#ffd84a;--acc:light-dark(#1f4fd1,#86a8ff)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip;margin:0}
+a{color:var(--acc)}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+.hero{background:var(--navy);color:#eef2f7;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 22px)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,64px)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:17px;color:#fff;text-decoration:none}
+.mono{width:38px;height:38px;border-radius:8px;background:var(--yel);color:var(--navy);display:grid;place-items:center;font-weight:800;font-size:15px}
+nav div{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+nav div a{color:#b9c6d6;text-decoration:none;font-weight:600;font-size:15px}
+nav div a:hover{color:#fff}
+.top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;align-items:end}
+.role{color:var(--yel);font-weight:700;font-size:16px;margin:0 0 12px}
+h1{font-size:clamp(34px,4.6vw,54px);line-height:1.05;letter-spacing:-.02em;margin:0 0 16px;font-weight:800;color:#fff}
+.lede{font-size:18px;color:#c3cfdc;max-width:58ch;margin:0 0 24px}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#2a3d57;border:1px solid #2a3d57;border-radius:8px;overflow:hidden}
+.figs div{background:var(--navy2);padding:18px 20px;display:flex;flex-direction:column;gap:4px}
+.figs strong{font-size:clamp(26px,2.8vw,34px);font-weight:800;line-height:1;letter-spacing:-.02em;color:var(--yel);white-space:nowrap}
+.figs span{font-size:14px;color:#c3cfdc}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid currentColor;color:inherit;background:none;font:inherit;font-weight:700;cursor:pointer}
+.btn.y{background:var(--yel);border-color:var(--yel);color:var(--navy)}
+.btn:hover{opacity:.88}
+.fig{position:relative;min-height:400px;margin-top:40px;border:1px solid #2a3d57;border-radius:10px;background:var(--navy2)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{font-size:14px;color:#9fb0c3;margin:10px 0 0}
+h2{font-size:clamp(28px,3.2vw,38px);line-height:1.1;letter-spacing:-.02em;margin:0 0 10px;font-weight:800}
+.sub{color:var(--slate);margin:0 0 30px;max-width:64ch;font-size:17px}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px}
+.about p{margin:0 0 14px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;margin:0}
+.facts dt{font-size:14px;color:var(--slate)}
+.facts dd{margin:2px 0 0;font-weight:700}
+.alt{background:var(--panel)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}
+.filters button{font:inherit;font-size:15px;font-weight:600;min-height:40px;padding:0 16px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:10px;background:var(--bg);transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--acc);transform:translateY(-2px)}
+.cat{font-size:13px;font-weight:700;color:var(--acc)}
+.card h3{margin:0;font-size:19px;line-height:1.25;font-weight:700}
+.card p{margin:0;color:var(--slate);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:13px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.cf{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.open{font:inherit;font-weight:700;font-size:15px;color:var(--acc);background:none;border:0;padding:6px 0;cursor:pointer}
+.open:hover{text-decoration:underline}
+.live{font-size:14px;font-weight:600;text-decoration:none}
+.ml{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ml a{display:flex;flex-direction:column;gap:6px;padding:18px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);background:var(--bg)}
+.ml a:hover{border-color:var(--acc)}
+.ml b{font-size:16px}
+.ml span{font-size:14px;color:var(--slate)}
+.ml i{font-style:normal;font-size:13px;color:var(--acc);font-weight:700;margin-top:auto}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.skills h3{font-size:16px;margin:0 0 8px;font-weight:700}
+.skills p{margin:0;color:var(--slate);font-size:15px}
+.contact{background:var(--navy);color:#eef2f7}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.contact h2{color:#fff}
+.contact .sub{color:#c3cfdc;margin:0}
+footer{color:var(--slate);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+dialog{width:min(820px,calc(100vw - 24px));max-height:calc(100dvh - 32px);border:0;border-radius:12px;padding:0;background:var(--bg);color:var(--ink);box-shadow:0 20px 50px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(8,15,26,.6)}
+.dh{position:sticky;top:0;background:var(--navy);color:#fff;padding:22px 24px;display:flex;justify-content:space-between;gap:16px;align-items:flex-start;z-index:1}
+.dh h2{color:#fff;font-size:clamp(24px,3vw,30px);margin:4px 0 0}
+.dh .cat{color:var(--yel)}
+.x{font:inherit;font-size:15px;font-weight:700;background:none;color:#fff;border:1px solid #4a5f7a;border-radius:6px;min-height:40px;padding:0 14px;cursor:pointer;flex:none}
+.db{padding:24px}
+.db h3{font-size:17px;margin:26px 0 8px;font-weight:700}
+.db h3:first-child{margin-top:0}
+.db p{margin:0 0 10px}
+.db ul{margin:0;padding-left:20px}
+.db li{margin:4px 0}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:8px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;align-items:start;padding:10px 12px;background:var(--panel);border-radius:8px;margin:0}
+.steps li::before{content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--yel);display:grid;place-items:center;font-weight:800;font-size:13px}
+.steps b{display:block}
+.steps span{color:var(--slate);font-size:15px}
+.links{display:flex;gap:10px;flex-wrap:wrap}
+.links a{display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border:2px solid var(--acc);border-radius:6px;font-weight:700;text-decoration:none}
+.note{font-size:14px;color:var(--slate);background:var(--panel);border-radius:8px;padding:12px 14px;margin-top:12px}
+@media(max-width:1000px){.grid,.ml{grid-template-columns:repeat(2,minmax(0,1fr))}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.top,.about,.contact .wrap{grid-template-columns:minmax(0,1fr)}.fig{min-height:620px}}
+@media(max-width:600px){.grid,.ml,.skills{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr)}nav div{gap:16px}}
+@media(prefers-reduced-motion:reduce){.tok{display:none}.card{transition:none}}
+</style>
+</head>
+<body>
+
+
+<header class="band hero">
+  <div class="wrap">
+    <nav><a class="brand" href="#top"><span class="mono">BM</span>Benson Moses Palaparthi</a>
+      <div><a href="#about">About</a><a href="#work">Work</a><a href="#ml">ML projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+    </nav>
+    <div class="top" id="top">
+      <div>
+        <p class="role">AI/ML Engineer · Dallas, Texas</p>
+        <h1>I build LLM automation that finds, decides and acts</h1>
+        <p class="lede">From a LinkedIn recruiter post to a tailored resume and a ready Gmail draft, with no manual steps. I design production pipelines with n8n, Claude, GPT and Python, and I explain every one of them below.</p>
+        <div class="btns"><a class="btn y" href="#work">View case studies</a><a class="btn" href="#contact">Get in touch</a></div>
+      </div>
+      <div class="figs" aria-label="Key numbers">
+        <div><strong>3× daily</strong><span>LinkedIn recruiter posts scanned</span></div>
+        <div><strong>3 / week</strong><span>LinkedIn posts written and published by AI</span></div>
+        <div><strong>800+</strong><span>videos given AI chapters and SEO</span></div>
+        <div><strong>13</strong><span>n8n workflows designed and built</span></div>
+      </div>
+    </div>
+    <div class="fig" id="flow" role="img" aria-label="LinkedIn job pipeline: scrape recruiter posts, extract email and match skills, skip if already applied, tailor resume with GPT and Claude, export DOCX and create Gmail draft, log to Sheets. Posts without an email go to a manual apply list."></div>
+    <p class="cap">Featured pipeline: LinkedIn recruiter post to tailored application. <button class="open" style="color:var(--yel)" data-open="linkedin-jobs">Read the case study →</button></p>
+  </div>
+</header>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About</h2>
+      <p class="sub" style="margin:0">Machine learning background, automation engineer by practice.</p>
+    </div>
+    <div>
+      <p>I hold a Master's in Computer Science with a focus on machine learning and data analytics. My early work was classic ML: churn, fraud and sentiment models. Today I build systems where language models do real work inside a larger pipeline: reading, classifying, writing and publishing.</p>
+      <p>I care about the parts that make automation safe to leave running: validating AI output before acting on it, retries on every external call, de-duplication so nobody is contacted twice, and rate limits that keep accounts in good standing.</p>
+      <dl class="facts">
+        <div><dt>Focus</dt><dd>LLM pipelines, AI agents, workflow automation</dd></div>
+        <div><dt>Core stack</dt><dd>n8n, Claude, GPT-4.1, Python, Node.js</dd></div>
+        <div><dt>Integrations</dt><dd>LinkedIn, Gmail, Google Workspace, YouTube, Telegram</dd></div>
+        <div><dt>Location</dt><dd>Dallas, Texas</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="work">
+  <div class="wrap">
+    <h2>Case studies</h2>
+    <p class="sub">Open any project for the problem, how it works step by step, the tech used and links to see it live.</p>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+    <div class="grid" id="cards"></div>
+  </div>
+</section>
+
+<section class="band" id="ml">
+  <div class="wrap">
+    <h2>Machine learning projects</h2>
+    <p class="sub">Model-building work on GitHub, with code and notebooks you can open.</p>
+    <div class="ml" id="mlgrid"></div>
+  </div>
+</section>
+
+<section class="band alt" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="sub">Tools I use every week.</p>
+    <div class="skills">
+      <div><h3>AI and machine learning</h3><p>Claude, GPT-4.1, AI agents, prompt design, structured output, Whisper, scikit-learn, TensorFlow/Keras, transformers</p></div>
+      <div><h3>Automation</h3><p>n8n workflows and sub-workflows, webhooks, schedules, batching, retries, rate limiting, error handling</p></div>
+      <div><h3>APIs and data</h3><p>LinkedIn, Gmail, Drive, Sheets, YouTube Data, Telegram, Instagram Graph, Apify, RapidAPI, Kafka</p></div>
+      <div><h3>Code and platforms</h3><p>Python, JavaScript, Node.js, HTML/CSS, PWAs, GitHub Actions, Kaggle, FFmpeg, Splunk, IBM MQ, Azure</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's talk</h2>
+      <p class="sub">Open to AI/ML engineering roles and automation projects through my employer. Workflow walkthroughs and demos are available on request.</p>
+    </div>
+    <div class="btns">
+      <a class="btn y" href="https://github.com/Bensonmoses">GitHub</a>
+          </div>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:22px">
+  <div class="wrap"><span>© 2026 Benson Moses Palaparthi · Dallas, Texas</span><span>Built and hosted on GitHub Pages</span></div>
+</footer>
+
+<dialog id="case" aria-labelledby="caseTitle"><div class="dh"><div><div class="cat" id="caseCat"></div><h2 id="caseTitle"></h2></div><button class="x" id="caseClose">Close</button></div><div class="db" id="caseBody"></div></dialog>
+
+<script>
+{
+const P=[
+{id:'linkedin-jobs',cat:'Job search automation',t:'LinkedIn recruiter-post job pipeline',s:'Finds recruiter posts on LinkedIn that match my skills, pulls the contact email and prepares a tailored application.',tags:['n8n','Apify','Kafka','GPT-4.1-mini','Claude','Gmail API'],
+problem:'Many recruiters share AI/ML roles as LinkedIn posts with an email address instead of a job-board link. These posts never reach job alerts, disappear in the feed within a day, and replying to each one by hand takes 20 to 30 minutes with a tailored resume.',
+steps:[['Scheduled scrape','Runs at 9 AM, 1 PM and 5 PM Central and collects recent posts for AI and ML search terms through Apify.'],['Email extraction','A regex pulls the recruiter email and drops job-board, no-reply and LinkedIn addresses. Posts with no usable email are dropped here.'],['Event stream','Clean posts are published to a Kafka topic, so collection never waits on slower AI steps.'],['Duplicate check','The tracker sheet is checked by post link, job ID and recruiter email, so no job or recruiter is contacted twice.'],['Resume tailoring','GPT-4.1-mini rewrites the base resume for the post, then Claude Haiku polishes it into ATS-ready HTML.'],['Document and email','Google Drive converts the HTML to DOCX, and a Gmail draft is created with the resume attached and a short, specific message.'],['Logging','Each application is written to the tracker with its status, and the temporary Drive file is deleted.']],
+decisions:['Kafka between scraping and processing so a slow AI call never loses new posts','Two models: GPT for faithful rewriting, Claude for clean formatting','Random 1 to 5 minute waits between sends to protect the Gmail account','Every AI output is validated before anything is sent'],
+results:['Runs three times a day without manual work','A tailored resume and email for every matching post','Full audit trail of every application in Google Sheets'],
+links:[['Related repo: Dice job scraper','https://github.com/Bensonmoses/Dice-Jobautomation']]},
+{id:'linkedin-content',cat:'LinkedIn content',t:'LinkedIn content engine',s:'Writes and publishes an AI engineering post with a custom infographic every Monday, Wednesday and Friday.',tags:['LinkedIn API','Claude Haiku','HTML to PNG','Telegram'],
+problem:'Posting consistently on LinkedIn builds a professional profile, but writing a good technical post and designing an image three times a week takes hours.',
+steps:[['Topic selection','A rotation of 14 current AI topics such as RAG vs fine-tuning and LLM agents, each with a hook, angle and hashtags, picked by week and weekday.'],['Post writing','Claude writes the post in a first-person, practical voice from the topic brief.'],['Infographic design','A second Claude agent designs an HTML infographic, which is rendered to a PNG image.'],['Publishing','The image is registered and uploaded through LinkedIn\'s API, then the post is published to my profile.'],['Logging and alert','The post is logged to Google Sheets and a Telegram message confirms it went live.']],
+decisions:['Separate agents for writing and design so each has a focused prompt','Topic rotation so posts never repeat in a short window','Telegram alert so I can review every post after it goes live'],
+results:['Three posts a week with no manual writing','Every post carries a unique, on-brand image'],links:[]},
+{id:'auto-apply',cat:'Job search automation',t:'Job auto-apply from job search APIs',s:'Pulls new AI, ML and data roles across US and remote listings and prepares tailored applications.',tags:['RapidAPI JSearch','GPT-4.1-mini','Claude','Google Drive','Sheets'],
+problem:'Good roles get hundreds of applicants within days. Finding fresh postings and sending a tailored resume quickly matters more than volume.',
+steps:[['Search','Queries JSearch for AI Engineer, ML Engineer, Data Scientist, NLP and LLM roles posted in the last three days, US and remote.'],['De-duplicate','Filters by link, job ID and recruiter email against the tracker, with a 24-hour rolling window.'],['Tailor','GPT-4.1-mini tailors the resume and Claude polishes it into ATS-ready HTML.'],['Export','Google Drive converts to DOCX.'],['Route','Roles with an email get an application email. The rest go to a manual apply list with the tailored resume ready.'],['Pace','A random 1 to 5 minute wait between sends, then a summary notification at the end of the run.']],
+decisions:['Never send to the same recruiter twice','Manual list for portal-only jobs instead of skipping them','Retries on every API call'],results:['Fresh roles each run with tailored resumes ready','Clear split between auto-email and manual applications'],links:[]},
+{id:'c2c',cat:'Job search automation',t:'C2C contract email apply',s:'A 27-node workflow for contract roles shared by email, with recruiter cooldowns.',tags:['n8n','Batch loops','Rate limiting','Gmail'],
+problem:'Contract (C2C) roles are mostly shared by email between recruiters, and the same recruiter often posts many roles a day.',
+steps:[['Search','Two searches, US and remote, merged into one list.'],['Extract emails','Parses each listing for the recruiter contact.'],['Cooldown','Checks the tracker and skips recruiters contacted recently.'],['Tailor and send','The same GPT and Claude tailoring chain, DOCX export and Gmail send.'],['Log and wait','Logs the application, deletes the temp file and waits a random interval.']],
+decisions:['A cooldown per recruiter instead of per job, so nobody gets several emails in a day'],results:['Contract roles handled with the same quality as full-time ones'],links:[]},
+{id:'gmail',cat:'Email automation',t:'Recruiter email automation',s:'Reads recruiter emails every 10 minutes, sorts them into seven categories and writes reply drafts.',tags:['Gmail API','Text classifier','Claude Haiku','Sub-workflows','Webhooks'],
+problem:'A job search brings dozens of recruiter emails a day: interviews, requests for details, rejections and spam. Sorting and replying takes hours.',
+steps:[['Poll inbox','Gmail trigger every 10 minutes.'],['Normalize','A code step cleans the subject, body, sender and thread.'],['Classify','Claude Haiku sorts each email into one of seven categories.'],['Label','The matching Gmail label is applied.'],['Draft','One shared draft agent writes a reply with category-specific instructions and saves it as a Gmail draft.'],['Summarize','A daily summary row is written to the tracker sheet.']],
+decisions:['One shared AI agent in a sub-workflow instead of seven copies','Drafts, not sends: a human always approves replies','A webhook service that creates drafts for any other workflow'],results:['Every recruiter email labelled and answered in draft within minutes'],links:[]},
+{id:'telegram',cat:'AI assistant',t:'Telegram resume and apply bot',s:'Paste a job description into Telegram and get back an ATS-formatted resume file and an application email.',tags:['Telegram Bot API','n8n','GPT-4.1-mini','Claude','Google Drive'],
+problem:'Tailoring a resume on a phone is close to impossible. I wanted a resume in under a minute from wherever I saw the job.',
+steps:[['Command','/resume, /apply or /message with the job description in one message.'],['Draft','GPT-4.1-mini drafts the tailored resume.'],['Polish','Claude Haiku formats it as ATS HTML with consistent styling.'],['Convert','Google Drive converts HTML to DOCX.'],['Deliver','The bot sends the .docx file, and for /apply a short email that mentions only skills found in both the resume and the job post.'],['Clean up','The temporary Drive file is deleted.']],
+decisions:['Raw Telegram API calls for clean messages','Each AI agent has its own model node','Usage hints when a command arrives without a job description'],results:['44-node bot handling three commands','Resume file delivered straight to the phone'],links:[]},
+{id:'youtube',cat:'Media and content',t:'YouTube channel automation',s:'Speech-to-text and metadata pipeline for a Telugu and English channel with more than 800 videos.',tags:['Python','Node.js','Whisper','Kaggle GPU','YouTube Data API'],
+problem:'A ministry channel had hundreds of long videos with no chapters, thin descriptions and no tags, so viewers could not find or navigate sermons.',
+steps:[['Audio download','Audio for each video is downloaded and pushed to a Kaggle dataset in batches of 25.'],['Transcription','Whisper runs on free Kaggle GPUs and returns time-stamped transcripts.'],['Chapters and copy','Chapters, a bilingual description and tags are written for each video from its transcript.'],['Publish','A Node.js publisher updates each video through the YouTube Data API, adds a timestamp comment and assigns playlists.'],['Quota safety','About 350 quota units per video, batches sized to the daily limit, and only failed items are retried.']],
+decisions:['Free GPU time on Kaggle instead of local or paid transcription','Descriptions validated under the 5,000-character limit','Retry only failures so no video gets duplicate comments'],results:['800+ videos with chapters, bilingual descriptions and tags'],
+links:[['Open the channel','https://www.youtube.com/@pastorpmoses']]},
+{id:'websites',cat:'Web development',t:'Two bilingual websites as installable apps',s:'A 35-page ministry website and a Telugu and English ordering site, both installable on phones.',tags:['HTML/CSS/JS','GitHub Actions','GitHub Pages','PWA','Google Sheets'],
+problem:'A church and a charitable trust needed fast, bilingual websites that volunteers can keep up to date without touching code.',
+steps:[['Ministry site','35 pages in English and Telugu, hosted on GitHub Pages with a custom domain.'],['Daily YouTube sync','A GitHub Action reads 27 playlist feeds every morning, updates the sermon library and republishes the site.'],['Ordering site','Two sections, Supermarket and Travels, with portion and quantity options and a cart that never covers content.'],['Sheet-driven menu','Prices, availability and notices come from a Google Sheet that staff edit daily.'],['Installable apps','Both sites have a web app manifest and service worker, so they install on phones and work offline.']],
+decisions:['Static hosting for speed and zero cost','A Google Sheet as the content system for non-technical staff','Matching fonts and mobile styles across both sites'],results:['Both sites live with HTTPS and custom domains','Sermon library updates itself every day'],
+links:[['holyspiritprayerhouse.com','https://holyspiritprayerhouse.com'],['maryhouseservices.cloud','https://maryhouseservices.cloud'],['Site source on GitHub','https://github.com/Bensonmoses/holyspiritprayerhouse'],['Ordering site source','https://github.com/Bensonmoses/mary-house-of-compassion']]},
+{id:'social',cat:'Media and content',t:'Social media content pipeline',s:'Claude proposes video ideas three times a week, a human approves in Telegram, then scripts are written.',tags:['Claude Haiku','Telegram','Instagram Graph API','Facebook Pages','Sheets'],
+problem:'Coming up with fresh short-video ideas for several platforms every week is the hardest part of posting consistently.',
+steps:[['Ideas','On Monday, Wednesday and Friday an agent proposes video ideas.'],['Human approval','Ideas go to Telegram, where one is chosen.'],['Script','A sub-workflow writes the script and captions for the chosen idea.'],['Log','Everything is tracked in a Google Sheet.']],
+decisions:['A human approves before anything is made or posted'],results:['A steady pipeline of approved ideas and scripts'],
+links:[['Instagram account','https://www.instagram.com/hsph_oduru/']]},
+{id:'video',cat:'Media and content',t:'Short-video production pipeline',s:'Scripted vertical-video editing with noise removal, loudness matching and word-timed captions.',tags:['FFmpeg','DeepFilterNet','MediaPipe','Real-ESRGAN'],
+problem:'Turning long sermon recordings into short vertical clips needs clean audio, steady framing and readable captions, which is slow by hand.',
+steps:[['Cut','Segments are chosen and cut from the long video.'],['Clean audio','DeepFilterNet removes noise, then each phrase is levelled and the clip is mastered to -14 LUFS.'],['Frame','MediaPipe follows the speaker\'s face for a 9:16 crop.'],['Captions','Captions are timed to individual words, kept to two lines and off the face.'],['Upscale','Real-ESRGAN improves low-resolution footage when needed.']],
+decisions:['Every step scripted so a clip can be rebuilt after any change'],results:['Consistent, platform-ready vertical clips'],
+links:[['See the Shorts','https://www.youtube.com/@pastorpmoses/shorts']]},
+{id:'mq',cat:'Infrastructure',t:'IBM MQ and Splunk monitoring lab',s:'Splunk in WSL Ubuntu collecting logs from Windows IBM MQ and App Connect.',tags:['IBM MQ','App Connect','Splunk','WSL','Linux'],
+problem:'Practising enterprise messaging support needs a realistic setup where queue manager and broker logs are searchable in one place.',
+steps:[['Messaging','IBM MQ and App Connect Enterprise on Windows.'],['Collection','Splunk Universal Forwarder watches the MQ and ACE log folders.'],['Indexing','Splunk Enterprise 10 in WSL Ubuntu indexes and searches the logs.'],['Keep alive','A scheduled task keeps WSL and Splunk running.']],
+decisions:['WSL instead of a separate VM to keep the lab light'],results:['MQ and ACE errors searchable in Splunk in near real time'],links:[]},
+{id:'kafka',cat:'Infrastructure',t:'Event streaming for the job pipeline',s:'Kafka on a VPS decouples scraping from AI processing.',tags:['Kafka','VPS','n8n'],
+problem:'AI steps can take minutes. If scraping waited for them, new posts would be missed.',
+steps:[['Produce','The scraper publishes clean, email-confirmed posts to a raw_jobs topic.'],['Consume','Processing workflows read from the topic at their own pace.']],
+decisions:['A message queue between fast and slow stages'],results:['No lost posts during slow AI runs'],links:[]}
+];
+const ML=[
+['BERTweet sentiment analysis','Fine-tuned BERTweet transformer for multi-class Twitter sentiment with attention visualisation.','BERTweetSent-Deep-Sentiment-Dive-with-tweets'],
+['Credit card fraud detection','Imbalanced classification on 284K transactions with SMOTE, XGBoost and logistic regression.','Credit-Card-Fraud-Detection'],
+['Customer churn with a neural network','Keras/TensorFlow ANN with dropout and early stopping on a banking dataset.','Customer-Churn-Prediction-Using-Artificial-Neural-Network-DL'],
+['BCG X data science simulation','Customer churn prediction with Random Forest and exploratory analysis.','BCG-Data-Science-Job-Simulation-on-Forage'],
+['Bank churn with SMOTE','Logistic regression vs SVM with precision-recall AUC and ROC analysis.','Bank-Churn-SMOTE-Imbalance-dataset-using-Logistic-Regression-and-SVM'],
+['House price prediction with PCA','Dimensionality reduction, feature engineering and cross-validated regression.','House-price-prediction-using-Principal-Component-Analysis-and-Logistic-Regression']
+];
+const cats=['All',...new Set(P.map(p=>p.cat))];let cur='All';
+const F=document.getElementById('filters'),C=document.getElementById('cards');
+const renderF=()=>{F.innerHTML=cats.map(c=>`<button aria-pressed="${c===cur}" data-c="${c}">${c}</button>`).join('')};
+const renderC=()=>{C.innerHTML=P.filter(p=>cur==='All'||p.cat===cur).map(p=>`<article class="card"><div class="cat">${p.cat}</div><h3>${p.t}</h3><p>${p.s}</p><div class="tags">${p.tags.slice(0,4).map(x=>`<span>${x}</span>`).join('')}</div><div class="cf"><button class="open" data-open="${p.id}">Read case study →</button>${p.links[0]?`<a class="live" href="${p.links[0][1]}">${p.links[0][1].includes('github.com')?'View code':'View live'} ↗</a>`:''}</div></article>`).join('')};
+F.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;renderF();renderC()});
+renderF();renderC();
+document.getElementById('mlgrid').innerHTML=ML.map(m=>`<a href="https://github.com/Bensonmoses/${m[2]}"><b>${m[0]}</b><span>${m[1]}</span><i>View on GitHub ↗</i></a>`).join('');
+const D=document.getElementById('case');
+const openCase=id=>{const p=P.find(x=>x.id===id);if(!p)return;
+document.getElementById('caseCat').textContent=p.cat;document.getElementById('caseTitle').textContent=p.t;
+document.getElementById('caseBody').innerHTML=`<h3>The problem</h3><p>${p.problem}</p><h3>How it works</h3><ol class="steps">${p.steps.map(s=>`<li><div><b>${s[0]}</b><span>${s[1]}</span></div></li>`).join('')}</ol><h3>Key design decisions</h3><ul>${p.decisions.map(d=>`<li>${d}</li>`).join('')}</ul><h3>Outcome</h3><ul>${p.results.map(d=>`<li>${d}</li>`).join('')}</ul><h3>Tech used</h3><div class="tags">${p.tags.map(x=>`<span>${x}</span>`).join('')}</div>${p.links.length?`<h3>See it</h3><div class="links">${p.links.map(l=>`<a href="${l[1]}">${l[0]} ↗</a>`).join('')}</div>`:''}<p class="note">Workflow screenshots and a live walkthrough are available on request.</p>`;
+if(!D.open){try{D.showModal()}catch(e){D.setAttribute('open','')}}D.querySelector('.db').scrollTop=0;
+try{history.replaceState(null,'','#'+p.id)}catch(e){}};
+const closeCase=()=>{D.close();try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)openCase(b.dataset.open)});
+document.getElementById('caseClose').addEventListener('click',closeCase);
+D.addEventListener('click',e=>{if(e.target===D)closeCase()});
+const fromHash=()=>{const h=location.hash.slice(1);if(P.some(p=>p.id===h))openCase(h)};
+addEventListener('hashchange',fromHash);fromHash();
+
+const s=document.getElementById('flow');
+const main=[['LinkedIn posts','scraped 3× a day'],['Extract + match','email, AI/ML skills'],['Already applied?','tracker check'],['Tailor resume','GPT → Claude'],['DOCX + Gmail','draft with resume'],['Log to Sheets','status: Applied']];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const node=(x,y,w,h,t,sub,hot)=>`<g><rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="8" fill="#0d1b2e" stroke="${hot?'#ffd84a':'#3a506d'}" stroke-width="${hot?2.5:1.5}"/><text x="${x-w/2+18}" y="${y-4}" font-size="15" font-weight="700" fill="#ffffff">${t}</text><text x="${x-w/2+18}" y="${y+16}" font-size="13" fill="#9fb0c3">${sub}</text></g>`;
+const line=d=>`<path d="${d}" stroke="#6f86a3" stroke-width="2" fill="none" marker-end="url(#ar)"/>`;
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight;let out='',route;
+  if(W>=760){
+    const m=28,gap=(W-2*m)/3,nw=Math.min(230,gap-48),nh=64,y1=H*0.32,y2=H*0.72;
+    const px=i=>m+gap*i+gap/2;
+    for(let i=0;i<2;i++)out+=line(`M${px(i)+nw/2},${y1} L${px(i+1)-nw/2},${y1}`);
+    out+=line(`M${px(2)},${y1+nh/2} L${px(2)},${y2-nh/2}`);
+    for(let i=2;i>0;i--)out+=line(`M${px(i)-nw/2},${y2} L${px(i-1)+nw/2},${y2}`);
+    out+=`<text x="${px(2)+10}" y="${(y1+y2)/2+5}" font-size="13" fill="#9fb0c3">new job</text>`;
+    out+=`<text x="${px(1)}" y="${y1-nh/2-14}" text-anchor="middle" font-size="13" fill="#9fb0c3">no email → manual apply list</text>`;
+    out+=main.slice(0,3).map((n,i)=>node(px(i),y1,nw,nh,n[0],n[1],i==1)).join('');
+    out+=main.slice(3).map((n,i)=>node(px(2-i),y2,nw,nh,n[0],n[1],i==0)).join('');
+    out+=`<text x="${m}" y="34" font-size="14" font-weight="700" fill="#c3cfdc">Recruiter post in, tailored application out</text>`;
+    route=`M${px(0)},${y1} L${px(2)},${y1} L${px(2)},${y2} L${px(0)},${y2}`;
+  }else{
+    const nw=Math.min(280,W-48),nh=58,top=60,step=(H-top-20)/main.length,x=W/2;
+    const py=i=>top+step*i+step/2;
+    for(let i=0;i<main.length-1;i++)out+=line(`M${x},${py(i)+nh/2} L${x},${py(i+1)-nh/2}`);
+    out+=main.map((n,i)=>node(x,py(i),nw,nh,n[0],n[1],i==1||i==3)).join('');
+    out+=`<text x="${x}" y="32" text-anchor="middle" font-size="14" font-weight="700" fill="#c3cfdc">Recruiter post in, application out</text>`;
+    route=`M${x},${py(0)} L${x},${py(main.length-1)}`;
+  }
+  const tok=reduce?'':`<circle class="tok" r="7" fill="#ffd84a" stroke="#0d1b2e" stroke-width="2"><animateMotion dur="7s" repeatCount="indefinite" path="${route}"/></circle>`;
+  s.innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6f86a3"/></marker></defs>${out}${tok}</svg>`;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+
+</body>
+</html>
