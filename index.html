@@ -48,6 +48,9 @@ h1{font-size:clamp(34px,4.6vw,54px);line-height:1.05;letter-spacing:-.02em;margi
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid currentColor;color:inherit;background:none;font:inherit;font-weight:700;cursor:pointer}
 .btn.y{background:var(--yel);border-color:var(--yel);color:var(--navy)}
 .btn:hover{opacity:.88}
+.hcon{display:flex;flex-wrap:wrap;gap:6px 12px;margin:18px 0 0;font-size:16px;font-weight:600;color:#9fb0c3}
+.hcon a{color:#fff;text-decoration:none;border-bottom:1px solid #4a5f7a;white-space:nowrap}
+.hcon a:hover{border-color:var(--yel)}
 .fig{position:relative;min-height:400px;margin-top:40px;border:1px solid #2a3d57;border-radius:10px;background:var(--navy2)}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
 .cap{font-size:14px;color:#9fb0c3;margin:10px 0 0}
@@ -128,7 +131,8 @@ dialog::backdrop{background:rgba(8,15,26,.6)}
         <p class="role">AI/ML Engineer · Dallas, Texas</p>
         <h1>I build LLM automation that finds, decides and acts</h1>
         <p class="lede">From a LinkedIn recruiter post to a tailored resume and a ready Gmail draft, with no manual steps. I design production pipelines with n8n, Claude, GPT and Python, and I explain every one of them below.</p>
-        <div class="btns"><a class="btn y" href="#work">View case studies</a><a class="btn" href="#contact">Get in touch</a></div>
+        <div class="btns"><a class="btn y" href="#work">View case studies</a><a class="btn" href="https://www.linkedin.com/in/benson-moses/">LinkedIn</a></div>
+        <p class="hcon"><a id="heroTel" href="#contact">Call or text</a><span aria-hidden="true">·</span><a id="heroMail" href="#contact">Email</a></p>
       </div>
       <div class="figs" aria-label="Key numbers">
         <div><strong>3× daily</strong><span>LinkedIn recruiter posts scanned</span></div>
@@ -200,6 +204,7 @@ dialog::backdrop{background:rgba(8,15,26,.6)}
     <div class="btns">
       <a class="btn y" id="mailBtn" href="#contact">Email me</a>
       <a class="btn" id="telBtn" href="#contact">Call</a>
+      <a class="btn" href="https://www.linkedin.com/in/benson-moses/">LinkedIn</a>
       <a class="btn" href="https://github.com/Bensonmoses">GitHub</a>
       <p class="sub" id="contactText" style="flex-basis:100%;margin-top:6px;font-size:15px">Email and phone appear here when the page loads.</p>
     </div>
@@ -303,7 +308,8 @@ addEventListener('hashchange',fromHash);fromHash();
 {const u=['benson','p2011'].join('.'),dm=['gmail','com'].join('.'),em=u+'@'+dm;
 const ph=['940','218','4320'],tel='+1'+ph.join(''),phTxt='+1 ('+ph[0]+') '+ph[1]+'-'+ph[2];
 const mb=document.getElementById('mailBtn'),tb=document.getElementById('telBtn'),ct=document.getElementById('contactText');
-mb.href='mailto:'+em;tb.href='tel:'+tel;ct.textContent=em+'  ·  '+phTxt;}
+mb.href='mailto:'+em;tb.href='tel:'+tel;tb.textContent='Call '+phTxt;ct.textContent=em+'  ·  '+phTxt;
+const ht=document.getElementById('heroTel'),hm=document.getElementById('heroMail');ht.href='tel:'+tel;ht.textContent=phTxt;hm.href='mailto:'+em;hm.textContent=em;}
 const s=document.getElementById('flow');
 const main=[['LinkedIn posts','scraped 3× a day'],['Extract + match','email, AI/ML skills'],['Already applied?','tracker check'],['Tailor resume','GPT → Claude'],['DOCX + Gmail','draft with resume'],['Log to Sheets','status: Applied']];
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
