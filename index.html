@@ -198,8 +198,11 @@ dialog::backdrop{background:rgba(8,15,26,.6)}
       <p class="sub">Open to AI/ML engineering roles and automation projects through my employer. Workflow walkthroughs and demos are available on request.</p>
     </div>
     <div class="btns">
-      <a class="btn y" href="https://github.com/Bensonmoses">GitHub</a>
-          </div>
+      <a class="btn y" id="mailBtn" href="#contact">Email me</a>
+      <a class="btn" id="telBtn" href="#contact">Call</a>
+      <a class="btn" href="https://github.com/Bensonmoses">GitHub</a>
+      <p class="sub" id="contactText" style="flex-basis:100%;margin-top:6px;font-size:15px">Email and phone appear here when the page loads.</p>
+    </div>
   </div>
 </section>
 
@@ -296,6 +299,11 @@ D.addEventListener('click',e=>{if(e.target===D)closeCase()});
 const fromHash=()=>{const h=location.hash.slice(1);if(P.some(p=>p.id===h))openCase(h)};
 addEventListener('hashchange',fromHash);fromHash();
 
+// contact details assembled at runtime so scrapers reading raw HTML don't harvest them
+{const u=['benson','p2011'].join('.'),dm=['gmail','com'].join('.'),em=u+'@'+dm;
+const ph=['940','218','4320'],tel='+1'+ph.join(''),phTxt='+1 ('+ph[0]+') '+ph[1]+'-'+ph[2];
+const mb=document.getElementById('mailBtn'),tb=document.getElementById('telBtn'),ct=document.getElementById('contactText');
+mb.href='mailto:'+em;tb.href='tel:'+tel;ct.textContent=em+'  ·  '+phTxt;}
 const s=document.getElementById('flow');
 const main=[['LinkedIn posts','scraped 3× a day'],['Extract + match','email, AI/ML skills'],['Already applied?','tracker check'],['Tailor resume','GPT → Claude'],['DOCX + Gmail','draft with resume'],['Log to Sheets','status: Applied']];
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
